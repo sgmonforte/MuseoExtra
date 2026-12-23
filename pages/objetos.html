@@ -1,12 +1,99 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Objetos malditos</title>
     <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/objetos.css">
 </head>
+
 <body>
-    
+    <header class="header">
+        <a href="objetos.html" class="header__logo">
+            <span class="header__logo-icon">
+                <img src="../assets/images/museo.webp" alt="Icono del museo" class="header__logo-img"></img>
+            </span>
+            <span class="header__text">Museo</span>
+        </a>
+
+        <!--Botón de menú hamburguesa para móvil-->
+        <div class="nav-toggle" id="nav_togglebutton">
+            <span class="nav-toggle__line"></span>
+            <span class="nav-toggle__line"></span>
+            <span class="nav-toggle__line"></span>
+        </div>
+
+        <!--Menú-->
+        <nav class="nav" id="nav">
+            <ul class="nav__list">
+                <li class="nav__item"><a class="nav__link" href="../index.html">Inicio</a></li>
+                <li class="nav__item"><a class="nav__link" href="objetos.html">Objetos</a></li>
+                <li class="nav__item"><a class="nav__link" href="lugares.html">Lugares</a></li>
+                <li class="nav__item"><a class="nav__link" href="criaturas.html">Criaturas</a></li>
+            </ul>
+        </nav>
+    </header>
+    <div class="container">
+        <div class="inicio">
+            <h1 class="container__title">Objetos Malditos</h1>
+            <p class="container__text">Objetos que nunca debieron ser descubiertos</p>
+        </div>
+
+        <section class="collection">
+            <section class="collection__grid">
+                <article class="collection__card">
+                    <div class="collection__art">
+                        <img class="collection__image" src="../assets/images/annabelle.jpg" alt="La muñeca Anabelle" />
+                    </div>
+                    <div class="collection__content">
+                        <h3 class="collection__title">La muñeca Anabelle</h3>
+                        <p class="collection__text">Esta muñeca Raggedy Ann fue relacionada con supuestos sucesos
+                            paranormales en el apartamento de dos estudiantes. Los investigadores Ed y Lorraine Warren
+                            afirmaron que estaba poseída por un espíritu y la guardaron en una vitrina.</p>
+                        <p class="collection__location">Estados Unidos - Museo del ocultismo</p>
+                    </div>
+                </article>
+
+                <article class="collection__card">
+                    <div class="collection__art">
+                        <img class="collection__image" src="../assets/images/Hombre_angustiado.jpg" alt="El hombre angustiado" />
+                    </div>
+                    <div class="collection__content">
+                        <h3 class="collection__title">El hombre angustiado</h3>
+                        <p class="collection__text">Es un cuadro de aspecto perturbador que, según su propietario, fue creado utilizando sangre del propio artista. Se le atribuyen ruidos extraños, sombras y experiencias aterradoras dentro de la casa donde se encontraba.</p>
+                        <p class="collection__location">Reino Unido - Ubicación desconocida</p>
+                    </div>
+                </article>
+
+                <article class="collection__card">
+                    <div class="collection__art">
+                        <img class="collection__image" src="../assets/images/silla_de_la_muerte.jpg" alt="La silla de la muerte" />
+                    </div>
+                    <div class="collection__content">
+                        <h3 class="collection__title">Silla de la muerte</h3>
+                        <p class="collection__text">Según la leyenda, Thomas Busby maldijo su silla favorita antes de ser ejecutado en 1702. Desde entonces, se decía que cualquiera que se sentara en ella sufriría una muerte repentina. Por miedo, llegó a exhibirse colgada de una pared.</p>
+                        <p class="collection__location">Inglaterra - Thirsk Museum</p>
+                    </div>
+                </article>
+
+                <article class="collection__card">
+                    <div class="collection__art">
+                        <img class="collection__image" src="../assets/images/vestido_de_novia.jpg" alt="vestido de novia de Anna Baker" />
+                    </div>
+                    <div class="collection__content">
+                        <h3 class="collection__title">El vestido de novia de Anna Baker</h3>
+                        <p class="collection__text">Anna Baker nunca pudo casarse con el hombre al que amaba porque su padre se opuso. Según la leyenda, su vestido de novia quedó expuesto en la mansión familiar y algunos visitantes afirmaban verlo moverse misteriosamente.</p>
+                        <p class="collection__location">Pensilvania - Mansión Baker</p>
+                    </div>
+                </article>
+
+
+            </section>
+        </section>
+    </div>
+
 </body>
+
 </html>
