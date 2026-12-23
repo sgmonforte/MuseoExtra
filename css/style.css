@@ -2,3 +2,13 @@
     font-family: Cinzel;
     src: url(../assets/fonts/Cinzel-VariableFont_wght.ttf);
 }
+
+@font-face {
+    font-family: Lato;
+    src: url(../assets/fonts/Lato-Regular.ttf);
+}
+
+@font-face {
+    font-family: Cormorant;
+    src: url(../assets/fonts/CormorantGaramond-VariableFont_wght.ttf);
+}
