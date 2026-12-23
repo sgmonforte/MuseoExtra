@@ -1,3 +1,13 @@
+* {
+    margin: 0;
+}
+:root{
+    --negro : #171614;
+    --marron : #302820;
+    --dorado: #B49A70;
+    --marfil: #E7DDC8;
+}
+
 @font-face {
     font-family: Cinzel;
     src: url(../assets/fonts/Cinzel-VariableFont_wght.ttf);
