@@ -122,3 +122,105 @@ body {
     font-size: 0.9rem;
     font-style: Lato;
 }
+
+/*Formulario*/
+.form__container {
+    width: 90%; 
+    margin: 0 auto;
+    padding: 25px;
+    background-color: var(--marron);
+    color: var(--marfil);
+    border: 1px solid var(--dorado);
+
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.form__text {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.form__title{
+    color: var(--dorado);
+    font-size: 26px;
+    text-align: center;
+}
+
+.form__description {
+    color: var(--marfil);
+    font-size: 15px;
+    text-align: center;
+}
+
+.form{
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+
+/* CAMPOS */
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.label {
+    color: var(--dorado);
+    font-size: 15px;
+}
+
+.input,
+.select,
+.textarea {
+    width: 100%;
+    padding: 12px;
+    background-color: var(--negro);
+    color: var(--marfil);
+    border: 1px solid var(--dorado);
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.input::placeholder,
+.textarea::placeholder {
+    color: #a99d88;
+}
+
+.checkbox {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+}
+
+.input__checkbox {
+    width: 18px;
+    height: 18px;
+    accent-color: var(--dorado);
+}
+
+.label__checkbox {
+    color: var(--marfil);
+    font-size: 13px;
+}
+
+.btn {
+    width: 100%;
+    padding: 14px;
+    background-color: var(--dorado);
+    color: var(--negro);
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background-color: var(--marfil);
+}

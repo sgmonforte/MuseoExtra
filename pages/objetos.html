@@ -41,6 +41,7 @@
             <p class="container__text">Objetos que nunca debieron ser descubiertos</p>
         </div>
 
+        <!--Targetas-->
         <section class="collection">
             <section class="collection__grid">
                 <article class="collection__card">
@@ -58,39 +59,123 @@
 
                 <article class="collection__card">
                     <div class="collection__art">
-                        <img class="collection__image" src="../assets/images/Hombre_angustiado.jpg" alt="El hombre angustiado" />
+                        <img class="collection__image" src="../assets/images/Hombre_angustiado.jpg"
+                            alt="El hombre angustiado" />
                     </div>
                     <div class="collection__content">
                         <h3 class="collection__title">El hombre angustiado</h3>
-                        <p class="collection__text">Es un cuadro de aspecto perturbador que, según su propietario, fue creado utilizando sangre del propio artista. Se le atribuyen ruidos extraños, sombras y experiencias aterradoras dentro de la casa donde se encontraba.</p>
+                        <p class="collection__text">Es un cuadro de aspecto perturbador que, según su propietario, fue
+                            creado utilizando sangre del propio artista. Se le atribuyen ruidos extraños, sombras y
+                            experiencias aterradoras dentro de la casa donde se encontraba.</p>
                         <p class="collection__location">Reino Unido - Ubicación desconocida</p>
                     </div>
                 </article>
 
                 <article class="collection__card">
                     <div class="collection__art">
-                        <img class="collection__image" src="../assets/images/silla_de_la_muerte.jpg" alt="La silla de la muerte" />
+                        <img class="collection__image" src="../assets/images/silla_de_la_muerte.jpg"
+                            alt="La silla de la muerte" />
                     </div>
                     <div class="collection__content">
                         <h3 class="collection__title">Silla de la muerte</h3>
-                        <p class="collection__text">Según la leyenda, Thomas Busby maldijo su silla favorita antes de ser ejecutado en 1702. Desde entonces, se decía que cualquiera que se sentara en ella sufriría una muerte repentina. Por miedo, llegó a exhibirse colgada de una pared.</p>
+                        <p class="collection__text">Según la leyenda, Thomas Busby maldijo su silla favorita antes de
+                            ser ejecutado en 1702. Desde entonces, se decía que cualquiera que se sentara en ella
+                            sufriría una muerte repentina. Por miedo, llegó a exhibirse colgada de una pared.</p>
                         <p class="collection__location">Inglaterra - Thirsk Museum</p>
                     </div>
                 </article>
 
                 <article class="collection__card">
                     <div class="collection__art">
-                        <img class="collection__image" src="../assets/images/vestido_de_novia.jpg" alt="vestido de novia de Anna Baker" />
+                        <img class="collection__image" src="../assets/images/vestido_de_novia.jpg"
+                            alt="vestido de novia de Anna Baker" />
                     </div>
                     <div class="collection__content">
                         <h3 class="collection__title">El vestido de novia de Anna Baker</h3>
-                        <p class="collection__text">Anna Baker nunca pudo casarse con el hombre al que amaba porque su padre se opuso. Según la leyenda, su vestido de novia quedó expuesto en la mansión familiar y algunos visitantes afirmaban verlo moverse misteriosamente.</p>
+                        <p class="collection__text">Anna Baker nunca pudo casarse con el hombre al que amaba porque su
+                            padre se opuso. Según la leyenda, su vestido de novia quedó expuesto en la mansión familiar
+                            y algunos visitantes afirmaban verlo moverse misteriosamente.</p>
                         <p class="collection__location">Pensilvania - Mansión Baker</p>
                     </div>
                 </article>
 
 
             </section>
+        </section>
+
+        <!--Formulario-->
+        <section class="form__container">
+            <div class="form__text">
+                <h2 class="form__title">¿Conoces un objeto maldito?</h2>
+                <p class="form__description">Ayúdanos a descubrir nuevos objetos misteriosos</p>
+            </div>
+
+            <form action="#" method="post" class="form">
+
+                <!-- Nombre del objeto -->
+                <div class="campo">
+                    <label for="objeto" class="label">Nombre del objeto:</label>
+                    <input type="text" id="objeto" name="objeto" placeholder="Ej. El espejo de las sombras" required class="input">
+                </div>
+
+                <!-- Nombre del usuario -->
+                <div class="campo">
+                    <label for="nombre" class="label">Tu nombre:</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Escribe tu nombre" required class="input">
+                </div>
+
+                <!-- Correo electrónico -->
+                <div class="campo">
+                    <label for="correo" class="label">Correo electrónico:</label>
+                    <input type="email" id="correo" name="correo" placeholder="ejemplo@correo.com" required class="input">
+                </div>
+
+                <!-- Categoría -->
+                <div class="campo">
+                    <label for="categoria" class="label">Tipo de objeto:</label>
+
+                    <select class="select" id="categoria" name="categoria" required>
+                        <option value="">Selecciona una categoría</option>
+                        <option value="muneca">Muñeca o juguete</option>
+                        <option value="joya">Joya o piedra preciosa</option>
+                        <option value="espejo">Espejo o cuadro</option>
+                        <option value="mueble">Mueble u objeto antiguo</option>
+                        <option value="otro">Otro</option>
+                    </select>
+                </div>
+
+                <!-- Historia -->
+                <div class="campo">
+                    <label for="historia" class="label">Historia del objeto:</label>
+
+                    <textarea class="textarea" id="historia" name="historia" rows="5"
+                        placeholder="Cuéntanos su origen, su leyenda y por qué se considera maldito..."
+                        required></textarea>
+                </div>
+
+                <!-- Localización -->
+                <div class="campo">
+                    <label for="ubicacion" class="label">¿Dónde se encuentra?</label>
+
+                    <input type="text" id="ubicacion" name="ubicacion" placeholder="País, ciudad o museo" class="input">
+                </div>
+
+                <!-- Consentimiento -->
+                <div class="campo checkbox">
+                    <input type="checkbox" id="permiso" name="permiso" class="input__checkbox" required>
+
+                    <label for="permiso" class="label__checkbox">
+                        Acepto que mi historia pueda aparecer en el museo.
+                    </label>
+                </div>
+
+                <!-- Botón -->
+                <button type="submit" class="btn">
+                    Enviar al museo
+                </button>
+
+            </form>
+
         </section>
     </div>
 
