@@ -224,3 +224,142 @@ body {
 .btn:hover {
     background-color: var(--marfil);
 }
+
+.footer {
+    width: 100%;
+    background-color: var(--marron);
+    border-top: 1px solid var(--dorado);
+    margin-top: 50px;
+    padding: 35px 20px 15px;
+}
+
+/* CONTENEDOR */
+
+.footer__container {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* APARTADOS */
+
+.footer__section {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.footer__title {
+    color: var(--dorado);
+    font-family: Cinzel;
+    font-size: 18px;
+}
+
+.footer__text {
+    color: var(--marfil);
+    font-family: Cormorant;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+/* ENLACES */
+
+.footer__links {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 0;
+}
+
+.footer__links a,
+.footer__contact {
+    color: var(--marfil);
+    text-decoration: none;
+    font-family: Cormorant;
+    font-size: 16px;
+}
+
+.footer__links a:hover,
+.footer__contact:hover {
+    color: var(--dorado);
+}
+
+/* PARTE INFERIOR */
+
+.footer__bottom {
+    border-top: 1px solid var(--dorado);
+    margin-top: 30px;
+    padding-top: 15px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+
+    color: var(--marfil);
+    font-size: 13px;
+    text-align: center;
+}
+
+/*Responsive*/
+
+@media (min-width:768px){
+     .collection__grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.2rem;
+    }
+
+    .collection__image {
+        height: 230px;
+    }
+
+    .collection__title {
+        font-size: 1.2rem;
+    }
+
+}
+
+@media (min-width: 1024px) {
+
+    .collection__grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1.5rem;
+    }
+
+    .collection__image {
+        height: 250px;
+    }
+
+    .collection__content {
+        padding: 1rem;
+    }
+
+}
+
+@media (min-width: 1200px) {
+
+    .container {
+        max-width: 1200px;
+    }
+
+    .collection__grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1.5rem;
+    }
+
+    .collection__image {
+        height: 280px;
+    }
+
+    .collection__title {
+        font-size: 1.4rem;
+    }
+
+    .collection__content {
+        padding: 1.3rem;
+    }
+
+}
