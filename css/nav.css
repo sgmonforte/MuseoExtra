@@ -1,0 +1,29 @@
+.nav{
+    display: none;
+    width: 26%;
+}
+
+.nav__list{
+    display: flex;
+    justify-content: space-between;
+    list-style-type: none;
+}
+
+.nav__link{
+    color: var(--dorado);
+    text-decoration: none;
+}
+
+.nav__link:hover {
+    color: var(--marfil);
+}
+
+@media (min-width: 1024px) {
+    .nav{
+        display: block;
+    }
+
+    .nav-toggle{
+        display: none;
+    }
+}
