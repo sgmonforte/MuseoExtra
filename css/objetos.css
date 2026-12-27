@@ -6,15 +6,11 @@ body {
 
 
 .collection {
-  grid-area: collection;
+    grid-area: collection;
 }
 
 .inicio {
-  grid-area: inicio;
-}
-
-.footer {
-  grid-area: footer;
+    grid-area: inicio;
 }
 
 .header {
@@ -66,16 +62,15 @@ body {
     grid-template-areas:
         "inicio"
         "collection"
-        "footer";
 }
 
-.container__title{
+.container__title {
     color: var(--marfil);
     text-align: center;
     font-family: Cinzel;
 }
 
-.container__text{
+.container__text {
     color: var(--marfil);
     text-align: center;
     font-family: Cormorant;
@@ -125,7 +120,7 @@ body {
 
 /*Formulario*/
 .form__container {
-    width: 90%; 
+    width: 90%;
     margin: 0 auto;
     padding: 25px;
     background-color: var(--marron);
@@ -143,7 +138,7 @@ body {
     gap: 15px;
 }
 
-.form__title{
+.form__title {
     color: var(--dorado);
     font-size: 26px;
     text-align: center;
@@ -155,7 +150,7 @@ body {
     text-align: center;
 }
 
-.form{
+.form {
     display: flex;
     flex-direction: column;
     gap: 18px;
@@ -225,12 +220,14 @@ body {
     background-color: var(--marfil);
 }
 
+/*Footer*/
+
 .footer {
-    width: 100%;
     background-color: var(--marron);
     border-top: 1px solid var(--dorado);
     margin-top: 50px;
-    padding: 35px 20px 15px;
+    padding: 20px;
+    display: none;
 }
 
 /* CONTENEDOR */
@@ -238,8 +235,7 @@ body {
 .footer__container {
     display: flex;
     flex-direction: column;
-    gap: 30px;
-    max-width: 1200px;
+    gap: 20px;
     margin: 0 auto;
 }
 
@@ -261,10 +257,7 @@ body {
     color: var(--marfil);
     font-family: Cormorant;
     font-size: 16px;
-    line-height: 1.5;
 }
-
-/* ENLACES */
 
 .footer__links {
     list-style: none;
@@ -274,7 +267,7 @@ body {
     padding: 0;
 }
 
-.footer__links a,
+.link,
 .footer__contact {
     color: var(--marfil);
     text-decoration: none;
@@ -282,7 +275,7 @@ body {
     font-size: 16px;
 }
 
-.footer__links a:hover,
+.link:hover,
 .footer__contact:hover {
     color: var(--dorado);
 }
@@ -297,7 +290,7 @@ body {
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 8px;
+    gap: 4px;
 
     color: var(--marfil);
     font-size: 13px;
@@ -306,8 +299,8 @@ body {
 
 /*Responsive*/
 
-@media (min-width:768px){
-     .collection__grid {
+@media (min-width:768px) {
+    .collection__grid {
         grid-template-columns: repeat(2, 1fr);
         gap: 1.2rem;
     }
@@ -319,6 +312,26 @@ body {
     .collection__title {
         font-size: 1.2rem;
     }
+
+    .footer {
+        display: block;
+    }
+
+    .footer__container {
+        flex-direction: row;
+        justify-content: space-between;
+        gap: 30px;
+    }
+
+    .footer__section {
+        width: 30%;
+    }
+
+    .footer__bottom {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
 
 }
 
@@ -335,6 +348,14 @@ body {
 
     .collection__content {
         padding: 1rem;
+    }
+
+    .footer {
+        padding: 25px ;
+    }
+
+    .footer__title {
+        font-size: 20px;
     }
 
 }
@@ -360,6 +381,14 @@ body {
 
     .collection__content {
         padding: 1.3rem;
+    }
+
+    .footer__container {
+        gap: 30px;
+    }
+
+    .footer__section {
+        width: 33%;
     }
 
 }
