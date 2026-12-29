@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Criaturas extraños</title>
+    <link rel="stylesheet" href="../css/criaturas.css">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+    <header class="header">
+        <a href="objetos.html" class="header__logo">
+            <span class="header__logo-icon">
+                <img src="../assets/images/museo.webp" alt="Icono del museo" class="header__logo-img"></img>
+            </span>
+            <span class="header__text">Museo</span>
+        </a>
+
+        <!--Botón de menú hamburguesa para móvil-->
+        <div class="nav-toggle" id="nav_togglebutton">
+            <span class="nav-toggle__line"></span>
+            <span class="nav-toggle__line"></span>
+            <span class="nav-toggle__line"></span>
+        </div>
+
+        <!--Menú-->
+        <nav class="nav" id="nav">
+            <ul class="nav__list">
+                <li class="nav__item"><a class="nav__link" href="../index.html">Inicio</a></li>
+                <li class="nav__item"><a class="nav__link" href="objetos.html">Objetos</a></li>
+                <li class="nav__item"><a class="nav__link" href="lugares.html">Lugares</a></li>
+                <li class="nav__item"><a class="nav__link" href="criaturas.html">Criaturas</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="container">
+        <section class="front-page">
+            <h2 class="front-page__title">Criaturas Extrañas</h2>
+            <p class="front-page__text">Seres que habitan más allá de lo conocido.</p>
+            <a class="boton" href="#colection">Explorar colección</a>
+        </section>
+
+        <section id="colection" class="colection">
+            <nav class="filters">
+                <a class="boton activo" href="#">Todas</a>
+                <a class="boton" href="#">Bestias</a>
+                <a class="boton" href="#">Mágicas</a>
+            </nav>
+
+            <div class="galery">
+                <div class="card">
+                    <img src="../assets/images/grifo_umbrio.jpg" class="card__img" alt="Grifo Umbrío">
+                    <p class="card__text">Grifo Umbrío</p>
+                </div>
+                <div class="card">
+                    <img src="../assets/images/wendigo.jpg" class="card__img" alt="wendigo">
+                    <p class="card__text">Wendigo</p>
+                </div>
+                <div class="card">
+                    <img src="../assets/images/banshee.jpg" class="card__img" alt="banshee">
+                    <p class="card__text">Banshee</p>
+                </div>
+            </div>
+        </section>
+
+        <div class="creature-files">
+            <article class="info" id="grifo">
+                <img src="../assets/images/grifo_umbrio.jpg" class="info__img" alt="Grifo Umbrío">
+                <div>
+                    <h3 class="info__title">Grifo Umbrío</h3>
+                    <p class="info__text">Clasificación: Bestia</p>
+                    <p class="info__text">Peligrosidad: Alta</p>
+                    <p class="info__text">Hábitat: Montañas</p>
+                    <p class="info__text">Criatura de gran fuerza y inteligencia, capaz de atacar desde el aire.</p>
+                    <a class="boton info__btn" href="#">Leer expediente...</a>
+                </div>
+                <aside class="curiosities">
+                    <h3 class="curiosities__title">¿Sabías que…?</h3>
+                    <p  class="curiosities__text">En las leyendas griegas, los grifos custodiaban tesoros de oro.</p>
+                </aside>
+            </article>
+
+            <article class="info" id="wendigo">
+                <img src="../assets/images/wendigo.jpg" class="info__img" alt="Wendigo">
+                <div>
+                    <h3 class="info__title">Wendigo</h3>
+                    <p class="info__text">Clasificación: Bestia</p>
+                    <p class="info__text">Peligrosidad: Extrema</p>
+                    <p class="info__text">Hábitat: Bosques helados</p>
+                    <p class="info__text">Espíritu de un hambre insaciable que acecha en las noches de invierno.</p>
+                    <a class="boton info__btn" href="#">Leer expediente...</a>
+                </div>
+                <aside class="curiosities">
+                    <h3 class="curiosities__title">¿Sabías que…?</h3>
+                    <p  class="curiosities__text">El wendigo procede de las tradiciones de pueblos algonquinos de Norteamérica.</p>
+                </aside>
+            </article>
+
+            <article class="info" id="banshee">
+                <img src="../assets/images/banshee.jpg" class="info__img" alt="Banshee">
+                <div>
+                    <h3 class="info__title">Banshee</h3>
+                    <p class="info__text">Clasificación: Mágica</p>
+                    <p class="info__text">Peligrosidad: Media</p>
+                    <p class="info__text">Hábitat: Campos y colinas de Irlanda</p>
+                    <p class="info__text">Espíritu femenino cuyo lamento anuncia una muerte cercana.</p>
+                    <a class="boton info__btn" href="#">Leer expediente...</a>
+                </div>
+                <aside class="curiosities">
+                    <h3 class="curiosities__title">¿Sabías que…?</h3>
+                    <p  class="curiosities__text">Su nombre viene del irlandés «bean sí», que significa mujer de las hadas.</p>
+                </aside>
+            </article>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer__container">
+
+            <div class="footer__section">
+                <h3 class="footer__title">Museo de lo Extraño</h3>
+
+                <p class="footer__text">
+                    Un lugar donde descubrir objetos misteriosos,
+                    historias olvidadas y leyendas inexplicables.
+                </p>
+            </div>
+
+            <div class="footer__section">
+                <h3 class="footer__title">Explora el museo</h3>
+
+                <ul class="footer__links">
+                    <li><a href="objetos.html" class="link">Objetos malditos</a></li>
+                    <li><a href="criaturas.html" class="link">Criaturas extrañas</a></li>
+                    <li><a href="lugares.html" class="link">Lugares inexplicables</a></li>
+                </ul>
+            </div>
+
+            <div class="footer__section">
+                <h3 class="footer__title">Contacto</h3>
+
+                <p class="footer__text">
+                    ¿Conoces alguna historia misteriosa?
+                </p>
+
+                <a href="objetos.html#formulario" class="footer__contact">
+                    Comparte tu historia
+                </a>
+            </div>
+
+        </div>
+
+        <!-- Parte inferior -->
+        <div class="footer__bottom">
+            <p>Samuel García Monforte</p>
+            <p>IES Ribera del Tajo.</p>
+        </div>
+    </footer>
+
+</html>
