@@ -16,7 +16,7 @@
     flex-direction: column;
     align-items: center;
     text-align: center;
-    color: #fdf8f0;
+    color: var(--marfil);
 }
 
 .title {
@@ -42,3 +42,10 @@
     background-color: white;
     outline-color: white;
 }
+
+.btn { animation: aparecer 3s; }
+
+    @keyframes aparecer {
+        from { opacity: 0; }
+        to { opacity: 1; }
+    }

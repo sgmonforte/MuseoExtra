@@ -109,6 +109,7 @@
 .featured__info {
     font-size: 0.9rem;
 }
+
 /* Sabias que */
 .fact {
     grid-area: fact;
@@ -258,5 +259,21 @@
 
     .history {
         grid-template-columns: repeat(3, 1fr);
+    }
+
+    .featured__img,
+    .fact,
+    .history__article {
+        transition: all 0.5s;
+    }
+
+    .gallery__img {
+        opacity: 0.75;
+    }
+
+    .gallery__item:hover,
+    .fact:hover,
+    .history__article:hover {
+        transform: translate(0px, -5px);
     }
 }

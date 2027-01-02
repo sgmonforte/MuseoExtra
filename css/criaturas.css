@@ -147,7 +147,7 @@
     display: none;
 }
 
-.curiosities__title{
+.curiosities__title {
     color: var(--dorado);
     font-family: Cinzel;
 }
@@ -227,5 +227,28 @@
         display: block;
         margin: 0;
         font-size: 20px;
+    }
+
+    .card,
+    .card__text,
+    .info__img,
+    .curiosities {
+        transition: all 0.5s;
+    }
+
+    .card:hover {
+        transform: translate(0px, -10px);
+    }
+
+    .card:hover .card__text {
+        color: var(--dorado);
+    }
+
+    .info__img:hover {
+        transform: rotate(-1deg);
+    }
+
+    .curiosities:hover {
+        transform: rotate(1deg);
     }
 }
