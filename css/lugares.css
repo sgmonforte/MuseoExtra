@@ -1,0 +1,262 @@
+.lugares {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+        "front-page"
+        "featured"
+        "fact"
+        "others"
+        "history";
+    gap: 16px;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 12px;
+    color: var(--marfil);
+    font-family: Lato;
+}
+
+.front-page__title,
+.featured__title,
+.fact__title,
+.others__title,
+.history__title,
+.article__title {
+    font-family: Cinzel;
+}
+
+.front-page__text,
+.featured__text,
+.fact__text,
+.history__text {
+    font-family: Cormorant;
+}
+
+.featured__info,
+.article__text,
+.gallery__name,
+.btn {
+    font-family: Lato;
+}
+
+/* Botón */
+.btn {
+    display: inline-block;
+    padding: 8px 20px;
+    border: 1px solid var(--dorado);
+    border-radius: 6px;
+    background: var(--marron);
+    color: var(--marfil);
+    text-decoration: none;
+}
+
+.btn:hover {
+    background: var(--marron);
+}
+
+/* Portada */
+.front-page {
+    grid-area: front-page;
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    min-height: 420px;
+    padding: 24px 16px;
+    background-image: url(../assets/images/bosque.jpg);
+    background-position: center;
+}
+
+.front-page__content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    text-align: center;
+}
+
+.front-page__title {
+    max-width: 300px;
+    font-size: 2.3rem;
+}
+
+/* Destacado */
+.featured {
+    grid-area: featured;
+    display: grid;
+    grid-template-columns: 2fr 3fr;
+    gap: 14px;
+    padding: 8px;
+    border: 1px solid var(--dorado);
+    border-radius: 6px;
+}
+
+.featured__img {
+    width: 100%;
+    object-fit: cover;
+}
+
+.featured__content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    gap: 8px;
+}
+
+.featured__title {
+    font-size: 1.4rem;
+}
+
+.featured__info {
+    font-size: 0.9rem;
+}
+/* Sabias que */
+.fact {
+    grid-area: fact;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 10px;
+    padding: 20px;
+    border-radius: 6px;
+    background: var(--dorado);
+    color: var(--marron);
+}
+
+.fact__title {
+    color: var(--marron);
+    font-size: 1.4rem;
+}
+
+.fact__text {
+    color: var(--marfil);
+}
+
+/* Otros lugares */
+.others {
+    grid-area: others;
+}
+
+.others__title {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 10px;
+    font-size: 1.4rem;
+    text-align: center;
+}
+
+
+/* Galería */
+.gallery {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 12px;
+}
+
+.gallery__item {
+    border: 1px solid var(--dorado);
+    color: var(--dorado);
+    text-align: center;
+    text-decoration: none;
+}
+
+.gallery__img {
+    display: block;
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.gallery__name {
+    display: block;
+    padding: 6px;
+}
+
+/* Historias */
+.history {
+    grid-area: history;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 14px;
+}
+
+.history__title {
+    text-align: center;
+}
+
+.history__text {
+    text-align: center;
+}
+
+.history__article {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 16px;
+    border: 1px solid var(--dorado);
+    border-radius: 6px;
+}
+
+.article__title {
+    margin: 0;
+    color: var(--dorado);
+    font-size: 1.3rem;
+}
+
+@media (min-width: 768px) {
+    .front-page__title {
+        font-size: 3rem;
+    }
+
+    .gallery {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .gallery__img {
+        height: 160px;
+    }
+
+    .history {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .history__title,
+    .history__text {
+        grid-column: 1 / -1;
+    }
+}
+
+@media (min-width: 1024px) {
+    .lugares {
+        grid-template-columns: 2fr 1fr;
+        grid-template-areas:
+            "front-page front-page"
+            "featured fact"
+            "others others"
+            "history history";
+    }
+
+    .gallery {
+        grid-template-columns: repeat(5, 1fr);
+    }
+}
+
+@media (min-width: 1200px) {
+    .lugares {
+        gap: 24px;
+        padding: 24px;
+    }
+
+    .front-page {
+        min-height: 520px;
+    }
+
+    .gallery__img {
+        height: 200px;
+    }
+
+    .history {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}

@@ -47,7 +47,7 @@
 }
 
 /*Coleccion*/
-.colection {
+.collection {
     grid-area: collection;
 }
 
@@ -99,7 +99,6 @@
 /*Info*/
 .creature-files {
     grid-area: info;
-
 }
 
 .info {
@@ -138,6 +137,7 @@
     color: var(--negro);
 }
 
+/*Curisosidades*/
 .curiosities {
     margin: 14px;
     padding: 14px;
@@ -217,7 +217,7 @@
     }
 
     .info {
-        grid-template-columns: 1fr 1fr 1fr;
+        grid-template-columns: repeat(3, 1fr);
         gap: 40px;
         padding: 40px;
         font-size: 20px;

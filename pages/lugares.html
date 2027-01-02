@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,8 +8,207 @@
     <link rel="stylesheet" href="../css/lugares.css">
     <link rel="stylesheet" href="../css/style.css">
 </head>
-<body>
 
-    
+<body>
+    <header class="header">
+        <a href="objetos.html" class="header__logo">
+            <span class="header__logo-icon">
+                <img src="../assets/images/museo.webp" alt="Icono del museo" class="header__logo-img"></img>
+            </span>
+            <span class="header__text">Museo</span>
+        </a>
+
+        <div class="nav-toggle" id="nav_togglebutton">
+            <span class="nav-toggle__line"></span>
+            <span class="nav-toggle__line"></span>
+            <span class="nav-toggle__line"></span>
+        </div>
+
+        <nav class="nav" id="nav">
+            <ul class="nav__list">
+                <li class="nav__item"><a class="nav__link" href="../index.html">Inicio</a></li>
+                <li class="nav__item"><a class="nav__link" href="objetos.html">Objetos</a></li>
+                <li class="nav__item"><a class="nav__link" href="lugares.html">Lugares</a></li>
+                <li class="nav__item"><a class="nav__link" href="criaturas.html">Criaturas</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="lugares">
+
+        <section class="front-page">
+            <div class="front-page__content">
+                <h1 class="front-page__title">Lugares Inexplicables</h1>
+                <p class="front-page__text">Hay lugares que es mejor no visitar.</p>
+            </div>
+        </section>
+        
+        <!-- Destacado -->
+        <article class="featured">
+            <img class="featured__img" src="../assets/images/linares.jpg" alt="Ilustración provisional de una mansión">
+            <div class="featured__content">
+                <h2 class="featured__title">Palacio de Linares</h2>
+                <p class="featured__text">Un palacio del siglo XIX donde, según la leyenda, vaga el fantasma de una niña
+                    llamada Raimunda.</p>
+                <p class="featured__info">Ubicación: Plaza de Cibeles, Madrid</p>
+                <p class="featured__info">Fenómenos: Voces y psicofonías, según testimonios</p>
+                <a class="btn featured__btn" href="#linares">Leer más</a>
+            </div>
+        </article>
+
+        <!-- Sabias que -->
+
+        <aside class="fact">
+            <h2 class="fact__title">¿Sabías que…?</h2>
+            <p class="fact__text">Las supuestas psicofonías del Palacio de Linares se hicieron famosas hacia 1990. Hoy
+                el edificio es la sede de la Casa de América.
+            </p>
+        </aside>
+
+        <!-- Otros lugares -->
+
+        <section class="others" id="otros">
+            <h2 class="others__title">Otros Lugares Destacados</h2>
+
+            <!-- Galeria de los otros lugares  -->
+            <div class="gallery">
+                <a class="gallery__item" href="#belchite">
+                    <img class="gallery__img" src="../assets/images/pueblo.jpg" alt="Pueblo de belchite">
+                    <span class="gallery__name">Pueblo Viejo de Belchite</span>
+                </a>
+                <a class="gallery__item" href="#belmez">
+                    <img class="gallery__img" src="../assets/images/Cara_mujer.jpg" alt="Caras de Bélmez">
+                    <span class="gallery__name">Las caras de Bélmez</span>
+                </a>
+                <a class="gallery__item" href="#ochate">
+                    <img class="gallery__img" src="../assets/images/Ochate.jpg" alt="Ochate">
+                    <span class="gallery__name">Ochate</span>
+                </a>
+                <a class="gallery__item" href="#jurado">
+                    <img class="gallery__img" src="../assets/images/Cortijo_Jurado.jpg" alt="Cortijo Jurado">
+                    <span class="gallery__name">Cortijo Jurado</span>
+                </a>
+                <a class="gallery__item" href="#zugarramurdi">
+                    <img class="gallery__img" src="../assets/images/Cuevas_de_Zugarramurdi.jpg"
+                        alt="Cueva de Zugarramurdi">
+                    <span class="gallery__name">Cueva de Zugarramurdi</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- Historias de los lugares -->
+        <section class="history">
+            <h2 class="history__title">Historias y detalles</h2>
+            <p class="history__text">Son leyendas y testimonios: ningún fenómeno paranormal está demostrado.</p>
+
+            <article class="history__article" id="linares">
+                <h3 class="article__title">Palacio de Linares</h3>
+                <p class="article__text">Ubicación: Madrid</p>
+                <p class="article__text">Fenómenos: Voces y apariciones</p>
+                <p class="article__text">Los marqueses de Linares levantaron el palacio en el siglo XIX. La leyenda dice
+                    que descubrieron que
+                    eran hermanos y ocultaron la muerte de su hija, Raimunda. No hay pruebas de que esa niña existiera.
+                    Hoy es la Casa de América.</p>
+                <p class="article__text">Visita: Consulta las visitas en Casa de América.</p>
+            </article>
+
+            <article class="history__article" id="belchite">
+                <h3 class="article__title">Pueblo Viejo de Belchite</h3>
+                <p class="article__text">Ubicación: Zaragoza</p>
+                <p class="article__text">Fenómenos: Lamentos, disparos y psicofonías</p>
+                <p class="article__text">En 1937, durante la Guerra Civil, una batalla destruyó el pueblo. Sus ruinas se
+                    conservan y hay quien
+                    asegura oír todavía los bombardeos.</p>
+                <p class="article__text">Visita: Se recorre con visita guiada.</p>
+            </article>
+
+            <article class="history__article" id="belmez">
+                <h3 class="article__title">Las caras de Bélmez</h3>
+                <p class="article__text">Ubicación: Bélmez de la Moraleda, Jaén</p>
+                <p class="article__text">Fenómenos: Rostros en el suelo</p>
+                <p class="article__text">En 1971, María Gómez Cámara vio aparecer una cara en el suelo de su cocina.
+                    Después surgieron otras.
+                    El caso se hizo famoso y muchos lo consideran un fraude.</p>
+                <p class="article__text">Visita: Consulta en el pueblo cómo visitarlo.</p>
+            </article>
+
+            <article class="history__article" id="ochate">
+                <h3 class="article__title">Ochate</h3>
+                <p class="article__text">Ubicación: Condado de Treviño, Burgos</p>
+                <p class="article__text">Fenómenos: Luces extrañas y psicofonías</p>
+                <p class="article__text">La leyenda cuenta que tres epidemias acabaron con sus habitantes en el siglo
+                    XIX. El pueblo quedó
+                    abandonado y se hizo célebre entre los aficionados al misterio.</p>
+                <p class="article__text">Visita: Quedan ruinas; respeta los terrenos privados.</p>
+            </article>
+
+            <article class="history__article" id="jurado">
+                <h3 class="article__title">Cortijo Jurado</h3>
+                <p class="article__text">Ubicación: Campanillas, Málaga</p>
+                <p class="article__text">Fenómenos: Apariciones y ruidos</p>
+                <p class="article__text">Hacienda del siglo XIX ligada a familias adineradas. La leyenda habla de
+                    jóvenes desaparecidas y
+                    túneles secretos.</p>
+                <p class="article__text">Visita: Está abandonado: no entres sin permiso.</p>
+            </article>
+
+            <article class="history__article" id="zugarramurdi">
+                <h3 class="article__title">Cueva de Zugarramurdi</h3>
+                <p class="article__text">Ubicación: Navarra</p>
+                <p class="article__text">Fenómenos: Relatos de aquelarres</p>
+                <p class="article__text">La tradición sitúa en la cueva reuniones de brujas. La persecución sí fue real:
+                    el auto de fe de
+                    Logroño de 1610 acabó con varios condenados a la hoguera.</p>
+                <p class="article__text">Visita: La cueva se puede visitar.</p>
+            </article>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="footer__container">
+
+            <div class="footer__section">
+                <h3 class="footer__title">Museo de lo Extraño</h3>
+
+                <p class="footer__text">
+                    Un lugar donde descubrir objetos misteriosos,
+                    historias olvidadas y leyendas inexplicables.
+                </p>
+            </div>
+
+            <div class="footer__section">
+                <h3 class="footer__title">Explora el museo</h3>
+
+                <ul class="footer__links">
+                    <li><a href="objetos.html" class="link">Objetos malditos</a></li>
+                    <li><a href="criaturas.html" class="link">Criaturas extrañas</a></li>
+                    <li><a href="lugares.html" class="link">Lugares inexplicables</a></li>
+                </ul>
+            </div>
+
+            <div class="footer__section">
+                <h3 class="footer__title">Contacto</h3>
+
+                <p class="footer__text">
+                    ¿Conoces alguna historia misteriosa?
+                </p>
+
+                <a href="objetos.html#formulario" class="footer__contact">
+                    Comparte tu historia
+                </a>
+            </div>
+
+        </div>
+
+        <!-- Parte inferior -->
+        <div class="footer__bottom">
+            <p>Samuel García Monforte</p>
+            <p>IES Ribera del Tajo.</p>
+        </div>
+    </footer>
+
+
 </body>
+
 </html>
